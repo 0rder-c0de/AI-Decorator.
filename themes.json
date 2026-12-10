@@ -1,0 +1,2945 @@
+{
+  "count": 420,
+  "themes": [
+    {
+      "id": "theme.001",
+      "name": "Cyberpunk City",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.002",
+      "name": "Cyberpunk Temple",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.003",
+      "name": "Cyberpunk Cavern",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.004",
+      "name": "Cyberpunk Sky",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.005",
+      "name": "Cyberpunk Ocean",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.006",
+      "name": "Cyberpunk Garden",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.007",
+      "name": "Cyberpunk Laboratory",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.008",
+      "name": "Cyberpunk Ruins",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.009",
+      "name": "Cyberpunk Station",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.010",
+      "name": "Cyberpunk Palace",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.011",
+      "name": "Cyberpunk Forest",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.012",
+      "name": "Cyberpunk Desert",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.013",
+      "name": "Cyberpunk Factory",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.014",
+      "name": "Cyberpunk Dimension",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.015",
+      "name": "Cyberpunk Dreamscape",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.016",
+      "name": "Cyberpunk Arena",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.017",
+      "name": "Cyberpunk Citadel",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.018",
+      "name": "Cyberpunk Village",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.019",
+      "name": "Cyberpunk Island",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.020",
+      "name": "Cyberpunk Machine",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.021",
+      "name": "Cyberpunk Cathedral",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.022",
+      "name": "Cyberpunk Moon",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.023",
+      "name": "Cyberpunk Planet",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.024",
+      "name": "Cyberpunk Reactor",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.025",
+      "name": "Cyberpunk Library",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.026",
+      "name": "Cyberpunk Fortress",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.027",
+      "name": "Cyberpunk Tunnel",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.028",
+      "name": "Cyberpunk Sanctuary",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.029",
+      "name": "Cyberpunk Harbor",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.030",
+      "name": "Cyberpunk Market",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.031",
+      "name": "Cyberpunk Tower",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.032",
+      "name": "Cyberpunk Valley",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.033",
+      "name": "Cyberpunk Workshop",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.034",
+      "name": "Cyberpunk Museum",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.035",
+      "name": "Cyberpunk Colony",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.036",
+      "name": "Cyberpunk Bridge",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.037",
+      "name": "Cyberpunk Highway",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.038",
+      "name": "Cyberpunk Castle",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.039",
+      "name": "Cyberpunk Dungeon",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.040",
+      "name": "Cyberpunk Sanctum",
+      "category": "Cyberpunk",
+      "prompt_hint": "Create a Geometry Dash cyberpunk visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.041",
+      "name": "Neon Glow City",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.042",
+      "name": "Neon Glow Temple",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.043",
+      "name": "Neon Glow Cavern",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.044",
+      "name": "Neon Glow Sky",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.045",
+      "name": "Neon Glow Ocean",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.046",
+      "name": "Neon Glow Garden",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.047",
+      "name": "Neon Glow Laboratory",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.048",
+      "name": "Neon Glow Ruins",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.049",
+      "name": "Neon Glow Station",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.050",
+      "name": "Neon Glow Palace",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.051",
+      "name": "Neon Glow Forest",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.052",
+      "name": "Neon Glow Desert",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.053",
+      "name": "Neon Glow Factory",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.054",
+      "name": "Neon Glow Dimension",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.055",
+      "name": "Neon Glow Dreamscape",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.056",
+      "name": "Neon Glow Arena",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.057",
+      "name": "Neon Glow Citadel",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.058",
+      "name": "Neon Glow Village",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.059",
+      "name": "Neon Glow Island",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.060",
+      "name": "Neon Glow Machine",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.061",
+      "name": "Neon Glow Cathedral",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.062",
+      "name": "Neon Glow Moon",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.063",
+      "name": "Neon Glow Planet",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.064",
+      "name": "Neon Glow Reactor",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.065",
+      "name": "Neon Glow Library",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.066",
+      "name": "Neon Glow Fortress",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.067",
+      "name": "Neon Glow Tunnel",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.068",
+      "name": "Neon Glow Sanctuary",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.069",
+      "name": "Neon Glow Harbor",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.070",
+      "name": "Neon Glow Market",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.071",
+      "name": "Neon Glow Tower",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.072",
+      "name": "Neon Glow Valley",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.073",
+      "name": "Neon Glow Workshop",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.074",
+      "name": "Neon Glow Museum",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.075",
+      "name": "Neon Glow Colony",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.076",
+      "name": "Neon Glow Bridge",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.077",
+      "name": "Neon Glow Highway",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.078",
+      "name": "Neon Glow Castle",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.079",
+      "name": "Neon Glow Dungeon",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.080",
+      "name": "Neon Glow Sanctum",
+      "category": "Neon Glow",
+      "prompt_hint": "Create a Geometry Dash neon glow visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.081",
+      "name": "Synthwave City",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.082",
+      "name": "Synthwave Temple",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.083",
+      "name": "Synthwave Cavern",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.084",
+      "name": "Synthwave Sky",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.085",
+      "name": "Synthwave Ocean",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.086",
+      "name": "Synthwave Garden",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.087",
+      "name": "Synthwave Laboratory",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.088",
+      "name": "Synthwave Ruins",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.089",
+      "name": "Synthwave Station",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.090",
+      "name": "Synthwave Palace",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.091",
+      "name": "Synthwave Forest",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.092",
+      "name": "Synthwave Desert",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.093",
+      "name": "Synthwave Factory",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.094",
+      "name": "Synthwave Dimension",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.095",
+      "name": "Synthwave Dreamscape",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.096",
+      "name": "Synthwave Arena",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.097",
+      "name": "Synthwave Citadel",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.098",
+      "name": "Synthwave Village",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.099",
+      "name": "Synthwave Island",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.100",
+      "name": "Synthwave Machine",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.101",
+      "name": "Synthwave Cathedral",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.102",
+      "name": "Synthwave Moon",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.103",
+      "name": "Synthwave Planet",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.104",
+      "name": "Synthwave Reactor",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.105",
+      "name": "Synthwave Library",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.106",
+      "name": "Synthwave Fortress",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.107",
+      "name": "Synthwave Tunnel",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.108",
+      "name": "Synthwave Sanctuary",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.109",
+      "name": "Synthwave Harbor",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.110",
+      "name": "Synthwave Market",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.111",
+      "name": "Synthwave Tower",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.112",
+      "name": "Synthwave Valley",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.113",
+      "name": "Synthwave Workshop",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.114",
+      "name": "Synthwave Museum",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.115",
+      "name": "Synthwave Colony",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.116",
+      "name": "Synthwave Bridge",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.117",
+      "name": "Synthwave Highway",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.118",
+      "name": "Synthwave Castle",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.119",
+      "name": "Synthwave Dungeon",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.120",
+      "name": "Synthwave Sanctum",
+      "category": "Synthwave",
+      "prompt_hint": "Create a Geometry Dash synthwave visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.121",
+      "name": "Vaporwave City",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.122",
+      "name": "Vaporwave Temple",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.123",
+      "name": "Vaporwave Cavern",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.124",
+      "name": "Vaporwave Sky",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.125",
+      "name": "Vaporwave Ocean",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.126",
+      "name": "Vaporwave Garden",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.127",
+      "name": "Vaporwave Laboratory",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.128",
+      "name": "Vaporwave Ruins",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.129",
+      "name": "Vaporwave Station",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.130",
+      "name": "Vaporwave Palace",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.131",
+      "name": "Vaporwave Forest",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.132",
+      "name": "Vaporwave Desert",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.133",
+      "name": "Vaporwave Factory",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.134",
+      "name": "Vaporwave Dimension",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.135",
+      "name": "Vaporwave Dreamscape",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.136",
+      "name": "Vaporwave Arena",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.137",
+      "name": "Vaporwave Citadel",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.138",
+      "name": "Vaporwave Village",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.139",
+      "name": "Vaporwave Island",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.140",
+      "name": "Vaporwave Machine",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.141",
+      "name": "Vaporwave Cathedral",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.142",
+      "name": "Vaporwave Moon",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.143",
+      "name": "Vaporwave Planet",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.144",
+      "name": "Vaporwave Reactor",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.145",
+      "name": "Vaporwave Library",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.146",
+      "name": "Vaporwave Fortress",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.147",
+      "name": "Vaporwave Tunnel",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.148",
+      "name": "Vaporwave Sanctuary",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.149",
+      "name": "Vaporwave Harbor",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.150",
+      "name": "Vaporwave Market",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.151",
+      "name": "Vaporwave Tower",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.152",
+      "name": "Vaporwave Valley",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.153",
+      "name": "Vaporwave Workshop",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.154",
+      "name": "Vaporwave Museum",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.155",
+      "name": "Vaporwave Colony",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.156",
+      "name": "Vaporwave Bridge",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.157",
+      "name": "Vaporwave Highway",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.158",
+      "name": "Vaporwave Castle",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.159",
+      "name": "Vaporwave Dungeon",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.160",
+      "name": "Vaporwave Sanctum",
+      "category": "Vaporwave",
+      "prompt_hint": "Create a Geometry Dash vaporwave visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.161",
+      "name": "Solarpunk City",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.162",
+      "name": "Solarpunk Temple",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.163",
+      "name": "Solarpunk Cavern",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.164",
+      "name": "Solarpunk Sky",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.165",
+      "name": "Solarpunk Ocean",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.166",
+      "name": "Solarpunk Garden",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.167",
+      "name": "Solarpunk Laboratory",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.168",
+      "name": "Solarpunk Ruins",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.169",
+      "name": "Solarpunk Station",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.170",
+      "name": "Solarpunk Palace",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.171",
+      "name": "Solarpunk Forest",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.172",
+      "name": "Solarpunk Desert",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.173",
+      "name": "Solarpunk Factory",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.174",
+      "name": "Solarpunk Dimension",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.175",
+      "name": "Solarpunk Dreamscape",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.176",
+      "name": "Solarpunk Arena",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.177",
+      "name": "Solarpunk Citadel",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.178",
+      "name": "Solarpunk Village",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.179",
+      "name": "Solarpunk Island",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.180",
+      "name": "Solarpunk Machine",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.181",
+      "name": "Solarpunk Cathedral",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.182",
+      "name": "Solarpunk Moon",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.183",
+      "name": "Solarpunk Planet",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.184",
+      "name": "Solarpunk Reactor",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.185",
+      "name": "Solarpunk Library",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.186",
+      "name": "Solarpunk Fortress",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.187",
+      "name": "Solarpunk Tunnel",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.188",
+      "name": "Solarpunk Sanctuary",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.189",
+      "name": "Solarpunk Harbor",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.190",
+      "name": "Solarpunk Market",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.191",
+      "name": "Solarpunk Tower",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.192",
+      "name": "Solarpunk Valley",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.193",
+      "name": "Solarpunk Workshop",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.194",
+      "name": "Solarpunk Museum",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.195",
+      "name": "Solarpunk Colony",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.196",
+      "name": "Solarpunk Bridge",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.197",
+      "name": "Solarpunk Highway",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.198",
+      "name": "Solarpunk Castle",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.199",
+      "name": "Solarpunk Dungeon",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.200",
+      "name": "Solarpunk Sanctum",
+      "category": "Solarpunk",
+      "prompt_hint": "Create a Geometry Dash solarpunk visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.201",
+      "name": "Steampunk City",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.202",
+      "name": "Steampunk Temple",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.203",
+      "name": "Steampunk Cavern",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.204",
+      "name": "Steampunk Sky",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.205",
+      "name": "Steampunk Ocean",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.206",
+      "name": "Steampunk Garden",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.207",
+      "name": "Steampunk Laboratory",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.208",
+      "name": "Steampunk Ruins",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.209",
+      "name": "Steampunk Station",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.210",
+      "name": "Steampunk Palace",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.211",
+      "name": "Steampunk Forest",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.212",
+      "name": "Steampunk Desert",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.213",
+      "name": "Steampunk Factory",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.214",
+      "name": "Steampunk Dimension",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.215",
+      "name": "Steampunk Dreamscape",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.216",
+      "name": "Steampunk Arena",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.217",
+      "name": "Steampunk Citadel",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.218",
+      "name": "Steampunk Village",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.219",
+      "name": "Steampunk Island",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.220",
+      "name": "Steampunk Machine",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.221",
+      "name": "Steampunk Cathedral",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.222",
+      "name": "Steampunk Moon",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.223",
+      "name": "Steampunk Planet",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.224",
+      "name": "Steampunk Reactor",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.225",
+      "name": "Steampunk Library",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.226",
+      "name": "Steampunk Fortress",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.227",
+      "name": "Steampunk Tunnel",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.228",
+      "name": "Steampunk Sanctuary",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.229",
+      "name": "Steampunk Harbor",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.230",
+      "name": "Steampunk Market",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.231",
+      "name": "Steampunk Tower",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.232",
+      "name": "Steampunk Valley",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.233",
+      "name": "Steampunk Workshop",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.234",
+      "name": "Steampunk Museum",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.235",
+      "name": "Steampunk Colony",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.236",
+      "name": "Steampunk Bridge",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.237",
+      "name": "Steampunk Highway",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.238",
+      "name": "Steampunk Castle",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.239",
+      "name": "Steampunk Dungeon",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.240",
+      "name": "Steampunk Sanctum",
+      "category": "Steampunk",
+      "prompt_hint": "Create a Geometry Dash steampunk visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.241",
+      "name": "Dieselpunk City",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.242",
+      "name": "Dieselpunk Temple",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.243",
+      "name": "Dieselpunk Cavern",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.244",
+      "name": "Dieselpunk Sky",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.245",
+      "name": "Dieselpunk Ocean",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.246",
+      "name": "Dieselpunk Garden",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.247",
+      "name": "Dieselpunk Laboratory",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.248",
+      "name": "Dieselpunk Ruins",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.249",
+      "name": "Dieselpunk Station",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.250",
+      "name": "Dieselpunk Palace",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.251",
+      "name": "Dieselpunk Forest",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.252",
+      "name": "Dieselpunk Desert",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.253",
+      "name": "Dieselpunk Factory",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.254",
+      "name": "Dieselpunk Dimension",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.255",
+      "name": "Dieselpunk Dreamscape",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.256",
+      "name": "Dieselpunk Arena",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.257",
+      "name": "Dieselpunk Citadel",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.258",
+      "name": "Dieselpunk Village",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.259",
+      "name": "Dieselpunk Island",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.260",
+      "name": "Dieselpunk Machine",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.261",
+      "name": "Dieselpunk Cathedral",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.262",
+      "name": "Dieselpunk Moon",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.263",
+      "name": "Dieselpunk Planet",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.264",
+      "name": "Dieselpunk Reactor",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.265",
+      "name": "Dieselpunk Library",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.266",
+      "name": "Dieselpunk Fortress",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.267",
+      "name": "Dieselpunk Tunnel",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.268",
+      "name": "Dieselpunk Sanctuary",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.269",
+      "name": "Dieselpunk Harbor",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.270",
+      "name": "Dieselpunk Market",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.271",
+      "name": "Dieselpunk Tower",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.272",
+      "name": "Dieselpunk Valley",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.273",
+      "name": "Dieselpunk Workshop",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.274",
+      "name": "Dieselpunk Museum",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.275",
+      "name": "Dieselpunk Colony",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.276",
+      "name": "Dieselpunk Bridge",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.277",
+      "name": "Dieselpunk Highway",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.278",
+      "name": "Dieselpunk Castle",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.279",
+      "name": "Dieselpunk Dungeon",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.280",
+      "name": "Dieselpunk Sanctum",
+      "category": "Dieselpunk",
+      "prompt_hint": "Create a Geometry Dash dieselpunk visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.281",
+      "name": "Biopunk City",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.282",
+      "name": "Biopunk Temple",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.283",
+      "name": "Biopunk Cavern",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.284",
+      "name": "Biopunk Sky",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.285",
+      "name": "Biopunk Ocean",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.286",
+      "name": "Biopunk Garden",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.287",
+      "name": "Biopunk Laboratory",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.288",
+      "name": "Biopunk Ruins",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.289",
+      "name": "Biopunk Station",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.290",
+      "name": "Biopunk Palace",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.291",
+      "name": "Biopunk Forest",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.292",
+      "name": "Biopunk Desert",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.293",
+      "name": "Biopunk Factory",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.294",
+      "name": "Biopunk Dimension",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.295",
+      "name": "Biopunk Dreamscape",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.296",
+      "name": "Biopunk Arena",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.297",
+      "name": "Biopunk Citadel",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.298",
+      "name": "Biopunk Village",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.299",
+      "name": "Biopunk Island",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.300",
+      "name": "Biopunk Machine",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.301",
+      "name": "Biopunk Cathedral",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.302",
+      "name": "Biopunk Moon",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.303",
+      "name": "Biopunk Planet",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.304",
+      "name": "Biopunk Reactor",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.305",
+      "name": "Biopunk Library",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.306",
+      "name": "Biopunk Fortress",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.307",
+      "name": "Biopunk Tunnel",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.308",
+      "name": "Biopunk Sanctuary",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.309",
+      "name": "Biopunk Harbor",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.310",
+      "name": "Biopunk Market",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.311",
+      "name": "Biopunk Tower",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.312",
+      "name": "Biopunk Valley",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.313",
+      "name": "Biopunk Workshop",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.314",
+      "name": "Biopunk Museum",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.315",
+      "name": "Biopunk Colony",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.316",
+      "name": "Biopunk Bridge",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.317",
+      "name": "Biopunk Highway",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.318",
+      "name": "Biopunk Castle",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.319",
+      "name": "Biopunk Dungeon",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.320",
+      "name": "Biopunk Sanctum",
+      "category": "Biopunk",
+      "prompt_hint": "Create a Geometry Dash biopunk visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.321",
+      "name": "Atompunk City",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.322",
+      "name": "Atompunk Temple",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.323",
+      "name": "Atompunk Cavern",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.324",
+      "name": "Atompunk Sky",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.325",
+      "name": "Atompunk Ocean",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.326",
+      "name": "Atompunk Garden",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.327",
+      "name": "Atompunk Laboratory",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.328",
+      "name": "Atompunk Ruins",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.329",
+      "name": "Atompunk Station",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.330",
+      "name": "Atompunk Palace",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.331",
+      "name": "Atompunk Forest",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.332",
+      "name": "Atompunk Desert",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.333",
+      "name": "Atompunk Factory",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.334",
+      "name": "Atompunk Dimension",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.335",
+      "name": "Atompunk Dreamscape",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.336",
+      "name": "Atompunk Arena",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.337",
+      "name": "Atompunk Citadel",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.338",
+      "name": "Atompunk Village",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.339",
+      "name": "Atompunk Island",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.340",
+      "name": "Atompunk Machine",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.341",
+      "name": "Atompunk Cathedral",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.342",
+      "name": "Atompunk Moon",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.343",
+      "name": "Atompunk Planet",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.344",
+      "name": "Atompunk Reactor",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.345",
+      "name": "Atompunk Library",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.346",
+      "name": "Atompunk Fortress",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.347",
+      "name": "Atompunk Tunnel",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.348",
+      "name": "Atompunk Sanctuary",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.349",
+      "name": "Atompunk Harbor",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.350",
+      "name": "Atompunk Market",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.351",
+      "name": "Atompunk Tower",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.352",
+      "name": "Atompunk Valley",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.353",
+      "name": "Atompunk Workshop",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.354",
+      "name": "Atompunk Museum",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.355",
+      "name": "Atompunk Colony",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.356",
+      "name": "Atompunk Bridge",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.357",
+      "name": "Atompunk Highway",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.358",
+      "name": "Atompunk Castle",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.359",
+      "name": "Atompunk Dungeon",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.360",
+      "name": "Atompunk Sanctum",
+      "category": "Atompunk",
+      "prompt_hint": "Create a Geometry Dash atompunk visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.361",
+      "name": "Dark Fantasy City",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.362",
+      "name": "Dark Fantasy Temple",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.363",
+      "name": "Dark Fantasy Cavern",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.364",
+      "name": "Dark Fantasy Sky",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.365",
+      "name": "Dark Fantasy Ocean",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.366",
+      "name": "Dark Fantasy Garden",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.367",
+      "name": "Dark Fantasy Laboratory",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.368",
+      "name": "Dark Fantasy Ruins",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.369",
+      "name": "Dark Fantasy Station",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.370",
+      "name": "Dark Fantasy Palace",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.371",
+      "name": "Dark Fantasy Forest",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.372",
+      "name": "Dark Fantasy Desert",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.373",
+      "name": "Dark Fantasy Factory",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.374",
+      "name": "Dark Fantasy Dimension",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.375",
+      "name": "Dark Fantasy Dreamscape",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.376",
+      "name": "Dark Fantasy Arena",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.377",
+      "name": "Dark Fantasy Citadel",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.378",
+      "name": "Dark Fantasy Village",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.379",
+      "name": "Dark Fantasy Island",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.380",
+      "name": "Dark Fantasy Machine",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.381",
+      "name": "Dark Fantasy Cathedral",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a cathedral setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.382",
+      "name": "Dark Fantasy Moon",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a moon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.383",
+      "name": "Dark Fantasy Planet",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a planet setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.384",
+      "name": "Dark Fantasy Reactor",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a reactor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.385",
+      "name": "Dark Fantasy Library",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a library setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.386",
+      "name": "Dark Fantasy Fortress",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a fortress setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.387",
+      "name": "Dark Fantasy Tunnel",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a tunnel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.388",
+      "name": "Dark Fantasy Sanctuary",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a sanctuary setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.389",
+      "name": "Dark Fantasy Harbor",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a harbor setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.390",
+      "name": "Dark Fantasy Market",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a market setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.391",
+      "name": "Dark Fantasy Tower",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a tower setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.392",
+      "name": "Dark Fantasy Valley",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a valley setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.393",
+      "name": "Dark Fantasy Workshop",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a workshop setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.394",
+      "name": "Dark Fantasy Museum",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a museum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.395",
+      "name": "Dark Fantasy Colony",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a colony setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.396",
+      "name": "Dark Fantasy Bridge",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a bridge setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.397",
+      "name": "Dark Fantasy Highway",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a highway setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.398",
+      "name": "Dark Fantasy Castle",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a castle setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.399",
+      "name": "Dark Fantasy Dungeon",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a dungeon setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.400",
+      "name": "Dark Fantasy Sanctum",
+      "category": "Dark Fantasy",
+      "prompt_hint": "Create a Geometry Dash dark fantasy visual theme for a sanctum setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.401",
+      "name": "High Fantasy City",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a city setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.402",
+      "name": "High Fantasy Temple",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a temple setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.403",
+      "name": "High Fantasy Cavern",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a cavern setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.404",
+      "name": "High Fantasy Sky",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a sky setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.405",
+      "name": "High Fantasy Ocean",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a ocean setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.406",
+      "name": "High Fantasy Garden",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a garden setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.407",
+      "name": "High Fantasy Laboratory",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a laboratory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.408",
+      "name": "High Fantasy Ruins",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a ruins setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.409",
+      "name": "High Fantasy Station",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a station setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.410",
+      "name": "High Fantasy Palace",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a palace setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.411",
+      "name": "High Fantasy Forest",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a forest setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.412",
+      "name": "High Fantasy Desert",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a desert setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.413",
+      "name": "High Fantasy Factory",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a factory setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.414",
+      "name": "High Fantasy Dimension",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a dimension setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.415",
+      "name": "High Fantasy Dreamscape",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a dreamscape setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.416",
+      "name": "High Fantasy Arena",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a arena setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.417",
+      "name": "High Fantasy Citadel",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a citadel setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.418",
+      "name": "High Fantasy Village",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a village setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.419",
+      "name": "High Fantasy Island",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a island setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    },
+    {
+      "id": "theme.420",
+      "name": "High Fantasy Machine",
+      "category": "High Fantasy",
+      "prompt_hint": "Create a Geometry Dash high fantasy visual theme for a machine setting. Preserve gameplay readability and clear obstacle silhouettes.",
+      "palette": []
+    }
+  ]
+}

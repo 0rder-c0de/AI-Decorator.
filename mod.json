@@ -1,0 +1,26 @@
+{
+  "geode": "v4.0.0",
+  "gd": {
+    "ios": "2.2074",
+    "win": "2.2074",
+    "mac": "2.2074",
+    "android": "2.2074"
+  },
+  "id": "void.ai-decorator",
+  "name": "AI Level Decorator",
+  "version": "v0.1.0",
+  "developer": "void",
+  "description": "AI-assisted Geometry Dash decoration planning and theme library.",
+  "tags": [
+    "offline",
+    "utility"
+  ],
+  "settings": {
+    "api-endpoint": {
+      "name": "AI backend URL",
+      "description": "HTTPS URL for your private AI backend. Do not put an API key here.",
+      "type": "string",
+      "default": ""
+    }
+  }
+}
