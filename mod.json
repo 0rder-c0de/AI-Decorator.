@@ -9,7 +9,7 @@
     "id": "void.ai-decorator",
     "name": "AI Level Decorator",
     "version": "v0.1.0",
-  "developer": "void
+  "developer": "void",
   "description": "AI-assisted Geometry Dash decoration planning and theme library.",
   "tags": [
     "offline",
