@@ -8,19 +8,11 @@
     },
     "id": "void.ai-decorator",
     "name": "AI Level Decorator",
-    "version": "v0.1.0",
-  "developer": "void",
-  "description": "AI-assisted Geometry Dash decoration planning and theme library.",
-  "tags": [
-    "offline",
-    "utility"
-  ],
-  "settings": {
-    "api-endpoint": {
-      "name": "AI backend URL",
-      "description": "HTTPS URL for your private AI backend. Do not put an API key here.",
-      "type": "string",
-      "default": ""
-    }
-  }
+    "version": "v0.2.0",
+    "developer": "void",
+    "description": "AI-assisted Geometry Dash decoration studio and theme library.",
+    "tags": [
+        "utility",
+        "gameplay"
+    ]
 }
