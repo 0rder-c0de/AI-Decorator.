@@ -1,15 +1,15 @@
 {
-  "gd": {
-    "ios": "2.2091",
-    "win": "2.2091",
-    "mac": "2.2091",
-    "android": "2.2091"
-},
-  },
-  "id": "void.ai-decorator",
-  "name": "AI Level Decorator",
-  "version": "v0.1.0",
-  "developer": "void",
+    "geode": "6.1.0",
+    "gd": {
+        "ios": "2.2091",
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "void.ai-decorator",
+    "name": "AI Level Decorator",
+    "version": "v0.1.0",
+  "developer": "void
   "description": "AI-assisted Geometry Dash decoration planning and theme library.",
   "tags": [
     "offline",
